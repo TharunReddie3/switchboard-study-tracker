@@ -37,7 +37,9 @@
         <h2 id="weekTitle"></h2>
         <p id="weekDesc"></p>
         <div class="track"><div id="weekBar"></div></div>
-        <div class="sectionhead"><h3>Study checklist</h3><span id="filterCount"></span></div>
+        <div class="sectionhead"><h3>Where to study</h3><span>Recommended resources</span></div>
+        <div id="resources"></div>
+        <div class="sectionhead checklisthead"><h3>Study checklist</h3><span id="filterCount"></span></div>
         <div id="checklist"></div>
         <label class="notes" for="notes">Weekly notes</label>
         <textarea id="notes" placeholder="Record interview questions, links, or topics to revisit..."></textarea>
@@ -46,6 +48,7 @@
     </div>
     <footer><span id="saveStatus">Progress saved on this device</span><div><button id="importBtn">Import backup</button><input type="file" id="importFile" accept=".json,application/json" hidden></div></footer>
   </main>
+  <script src="resources.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

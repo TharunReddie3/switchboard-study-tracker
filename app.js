@@ -140,6 +140,20 @@ function render() {
   el("notes").value = state.notes[i] || "";
   el("prev").disabled = i === 0;
   el("next").disabled = i === plan.length - 1;
+  el("resources").replaceChildren();
+  studyResources[i].forEach(resource => {
+    const link = document.createElement("a");
+    link.className = "resource";
+    link.href = resource.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    const title = document.createElement("strong");
+    title.textContent = resource.name + " ↗";
+    const detail = document.createElement("span");
+    detail.textContent = resource.tip;
+    link.append(title, detail);
+    el("resources").append(link);
+  });
   el("checklist").replaceChildren();
   week.tasks.forEach((task, j) => {
     const id = i + "-" + j;
