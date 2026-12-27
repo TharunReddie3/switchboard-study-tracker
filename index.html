@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <title>Switchboard · Study tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="logo">S</span><span>Switchboard</span></a>
+    <span class="toplabel">CAREER WORKSPACE</span>
+    <button id="backup" class="outline">Export progress</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> PERSONAL STUDY PLAN</div>
+        <h1>Job switch tracker</h1>
+        <p>Eight weeks to prepare for full stack and Java software engineering interviews.</p>
+      </div>
+      <div class="ring" id="ring"><div><strong id="percent">0%</strong><small>complete</small></div></div>
+    </section>
+    <section class="stats" aria-label="Progress overview">
+      <div class="stat"><span>Tasks completed</span><strong id="tasksStat">0 / 0</strong></div>
+      <div class="stat"><span>Weeks completed</span><strong id="weeksStat">0 / 8</strong></div>
+      <div class="stat"><span>Current focus</span><strong id="focusStat">Week 1</strong></div>
+    </section>
+    <div class="workspace">
+      <aside>
+        <div class="eyebrow">STUDY ROADMAP</div>
+        <nav id="weeks" aria-label="Study weeks"></nav>
+      </aside>
+      <section class="panel">
+        <div class="paneltop"><span class="eyebrow" id="weekLabel"></span><span class="badge" id="weekCount"></span></div>
+        <h2 id="weekTitle"></h2>
+        <p id="weekDesc"></p>
+        <div class="track"><div id="weekBar"></div></div>
+        <div class="sectionhead"><h3>Study checklist</h3><span id="filterCount"></span></div>
+        <div id="checklist"></div>
+        <label class="notes" for="notes">Weekly notes</label>
+        <textarea id="notes" placeholder="Record interview questions, links, or topics to revisit..."></textarea>
+        <div class="footnav"><button class="outline" id="prev">← Previous</button><button class="outline" id="next">Next week →</button></div>
+      </section>
+    </div>
+    <footer><span id="saveStatus">Progress saved on this device</span><div><button id="importBtn">Import backup</button><input type="file" id="importFile" accept=".json,application/json" hidden></div></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
